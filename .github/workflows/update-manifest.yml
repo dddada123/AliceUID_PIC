@@ -1,0 +1,37 @@
+name: Auto Update pic_manifest.json
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'aliceuid_pic/**'
+      - 'formts/**'
+      - 'update_manifest.py'
+
+permissions:
+  contents: write
+
+jobs:
+  update-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Regenerate pic_manifest.json
+        run: python update_manifest.py
+
+      - name: Commit updated manifest if changed
+        run: |
+          if [ -n "$(git status --porcelain pic_manifest.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add pic_manifest.json
+            git commit -m "chore: auto update pic_manifest.json [skip ci]"
+            git push
+          fi
