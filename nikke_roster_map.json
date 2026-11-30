@@ -1,0 +1,2065 @@
+{
+  "count": 206,
+  "characters": [
+    {
+      "id": 201001,
+      "resource_id": 10,
+      "name_code": 3001,
+      "name_tw": "拉毗",
+      "name_cn": "拉毗",
+      "corporation": "ELYSION",
+      "rare": "SR",
+      "file_stem": "c010_00"
+    },
+    {
+      "id": 201101,
+      "resource_id": 11,
+      "name_code": 3002,
+      "name_tw": "尼恩",
+      "name_cn": "尼恩",
+      "corporation": "ELYSION",
+      "rare": "SR",
+      "file_stem": "c011_00"
+    },
+    {
+      "id": 301201,
+      "resource_id": 12,
+      "name_code": 3005,
+      "name_tw": "阿妮斯",
+      "name_cn": "阿妮斯",
+      "corporation": "TETRA",
+      "rare": "SR",
+      "file_stem": "c012_00"
+    },
+    {
+      "id": 201401,
+      "resource_id": 14,
+      "name_code": 5071,
+      "name_tw": "尼恩：藍色海洋",
+      "name_cn": "尼恩：蓝色海洋",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c014_00"
+    },
+    {
+      "id": 301501,
+      "resource_id": 15,
+      "name_code": 5097,
+      "name_tw": "阿妮斯：閃耀夏日",
+      "name_cn": "阿妮斯：闪耀夏日",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c015_00"
+    },
+    {
+      "id": 201601,
+      "resource_id": 16,
+      "name_code": 5129,
+      "name_tw": "拉毗：小紅帽",
+      "name_cn": "拉毗：小红帽",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c016_00"
+    },
+    {
+      "id": 301701,
+      "resource_id": 17,
+      "name_code": 5169,
+      "name_tw": "阿妮斯：超級巨星",
+      "name_cn": "阿妮斯：超级巨星",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c017_00"
+    },
+    {
+      "id": 101801,
+      "resource_id": 18,
+      "name_code": 5170,
+      "name_tw": "尼恩：透視之眼",
+      "name_cn": "尼恩：透视之眼",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c018_00"
+    },
+    {
+      "id": 401901,
+      "resource_id": 19,
+      "name_code": 5185,
+      "name_tw": "瑪麗安：女王",
+      "name_cn": "玛丽安：女王",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c019_00"
+    },
+    {
+      "id": 202001,
+      "resource_id": 20,
+      "name_code": 3003,
+      "name_tw": "德爾塔",
+      "name_cn": "德尔塔",
+      "corporation": "ELYSION",
+      "rare": "SR",
+      "file_stem": "c020_00"
+    },
+    {
+      "id": 202201,
+      "resource_id": 22,
+      "name_code": 5015,
+      "name_tw": "西格娜",
+      "name_cn": "西格娜",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c022_00"
+    },
+    {
+      "id": 502301,
+      "resource_id": 23,
+      "name_code": 5154,
+      "name_tw": "德爾塔：怪盜忍者",
+      "name_cn": "德尔塔：怪盗忍者",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c023_00"
+    },
+    {
+      "id": 203001,
+      "resource_id": 30,
+      "name_code": 5016,
+      "name_tw": "波莉",
+      "name_cn": "波莉",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c030_00"
+    },
+    {
+      "id": 203201,
+      "resource_id": 32,
+      "name_code": 5017,
+      "name_tw": "米蘭達",
+      "name_cn": "米兰达",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c032_00"
+    },
+    {
+      "id": 203301,
+      "resource_id": 33,
+      "name_code": 5082,
+      "name_tw": "基里",
+      "name_cn": "基里",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c033_00"
+    },
+    {
+      "id": 204001,
+      "resource_id": 40,
+      "name_code": 1007,
+      "name_tw": "D",
+      "name_cn": "D",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c040_00"
+    },
+    {
+      "id": 204101,
+      "resource_id": 41,
+      "name_code": 5141,
+      "name_tw": "K",
+      "name_cn": "K",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c041_00"
+    },
+    {
+      "id": 204301,
+      "resource_id": 43,
+      "name_code": 5110,
+      "name_tw": "D：殺手妻子",
+      "name_cn": "D：杀手妻子",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c043_00"
+    },
+    {
+      "id": 306001,
+      "resource_id": 60,
+      "name_code": 3007,
+      "name_tw": "貝洛塔",
+      "name_cn": "贝洛塔",
+      "corporation": "TETRA",
+      "rare": "SR",
+      "file_stem": "c060_00"
+    },
+    {
+      "id": 306101,
+      "resource_id": 61,
+      "name_code": 3008,
+      "name_tw": "米卡",
+      "name_cn": "米卡",
+      "corporation": "TETRA",
+      "rare": "SR",
+      "file_stem": "c061_00"
+    },
+    {
+      "id": 306201,
+      "resource_id": 62,
+      "name_code": 5104,
+      "name_tw": "米卡：雪地夥伴",
+      "name_cn": "米卡：雪地伙伴",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c062_00"
+    },
+    {
+      "id": 306301,
+      "resource_id": 63,
+      "name_code": 5184,
+      "name_tw": "貝洛塔：南瓜女巫",
+      "name_cn": "贝洛塔：南瓜女巫",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c063_00"
+    },
+    {
+      "id": 207001,
+      "resource_id": 70,
+      "name_code": 5018,
+      "name_tw": "布麗德",
+      "name_cn": "布丽德",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c070_00"
+    },
+    {
+      "id": 207101,
+      "resource_id": 71,
+      "name_code": 5019,
+      "name_tw": "索林",
+      "name_cn": "索林",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c071_00"
+    },
+    {
+      "id": 207201,
+      "resource_id": 72,
+      "name_code": 5020,
+      "name_tw": "迪塞爾",
+      "name_cn": "迪塞尔",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c072_00"
+    },
+    {
+      "id": 207301,
+      "resource_id": 73,
+      "name_code": 5160,
+      "name_tw": "布麗德：靜默軌道",
+      "name_cn": "布丽德：静默轨道",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c073_00"
+    },
+    {
+      "id": 207401,
+      "resource_id": 74,
+      "name_code": 5158,
+      "name_tw": "索林：霜雪車票",
+      "name_cn": "索林：霜雪车票",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c074_00"
+    },
+    {
+      "id": 207501,
+      "resource_id": 75,
+      "name_code": 5159,
+      "name_tw": "迪塞爾：冬日甜心",
+      "name_cn": "迪塞尔：冬日甜心",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c075_00"
+    },
+    {
+      "id": 108001,
+      "resource_id": 80,
+      "name_code": 5021,
+      "name_tw": "桑迪",
+      "name_cn": "桑迪",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c080_00"
+    },
+    {
+      "id": 108201,
+      "resource_id": 82,
+      "name_code": 5011,
+      "name_tw": "麗塔",
+      "name_cn": "丽塔",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c082_00"
+    },
+    {
+      "id": 209001,
+      "resource_id": 90,
+      "name_code": 5005,
+      "name_tw": "艾瑪",
+      "name_cn": "艾玛",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c090_00"
+    },
+    {
+      "id": 209101,
+      "resource_id": 91,
+      "name_code": 5022,
+      "name_tw": "貝斯蒂",
+      "name_cn": "贝斯蒂",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c091_00"
+    },
+    {
+      "id": 209201,
+      "resource_id": 92,
+      "name_code": 5023,
+      "name_tw": "銀華",
+      "name_cn": "银华",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c092_00"
+    },
+    {
+      "id": 209301,
+      "resource_id": 93,
+      "name_code": 5147,
+      "name_tw": "艾瑪：戰術升級",
+      "name_cn": "艾玛：战术升级",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c093_00"
+    },
+    {
+      "id": 209401,
+      "resource_id": 94,
+      "name_code": 5148,
+      "name_tw": "貝斯蒂：戰術升級",
+      "name_cn": "贝斯蒂：战术升级",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c094_00"
+    },
+    {
+      "id": 209501,
+      "resource_id": 95,
+      "name_code": 5149,
+      "name_tw": "銀華：戰術升級",
+      "name_cn": "银华：战术升级",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c095_00"
+    },
+    {
+      "id": 110001,
+      "resource_id": 100,
+      "name_code": 1010,
+      "name_tw": "拉普拉斯",
+      "name_cn": "拉普拉斯",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c100_00"
+    },
+    {
+      "id": 110101,
+      "resource_id": 101,
+      "name_code": 5024,
+      "name_tw": "德雷克",
+      "name_cn": "德雷克",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c101_00"
+    },
+    {
+      "id": 110201,
+      "resource_id": 102,
+      "name_code": 5001,
+      "name_tw": "麥斯威爾",
+      "name_cn": "麦斯威尔",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c102_00"
+    },
+    {
+      "id": 110301,
+      "resource_id": 103,
+      "name_code": 5177,
+      "name_tw": "拉普拉斯：究極英雄",
+      "name_cn": "拉普拉斯：究极英雄",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c103_00"
+    },
+    {
+      "id": 110401,
+      "resource_id": 104,
+      "name_code": 5181,
+      "name_tw": "德雷克：終極反派",
+      "name_cn": "德雷克：终极反派",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c104_00"
+    },
+    {
+      "id": 110501,
+      "resource_id": 105,
+      "name_code": 5178,
+      "name_tw": "麥斯威爾：平凡技師",
+      "name_cn": "麦斯威尔：平凡技师",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c105_00"
+    },
+    {
+      "id": 111001,
+      "resource_id": 110,
+      "name_code": 5025,
+      "name_tw": "克拉烏",
+      "name_cn": "克拉乌",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c110_00"
+    },
+    {
+      "id": 111101,
+      "resource_id": 111,
+      "name_code": 1020,
+      "name_tw": "豺狼",
+      "name_cn": "豺狼",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c111_00"
+    },
+    {
+      "id": 311201,
+      "resource_id": 112,
+      "name_code": 1022,
+      "name_tw": "毒蛇",
+      "name_cn": "毒蛇",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c112_00"
+    },
+    {
+      "id": 211301,
+      "resource_id": 113,
+      "name_code": 5166,
+      "name_tw": "E.H.",
+      "name_cn": "E.H.",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c113_00"
+    },
+    {
+      "id": 112001,
+      "resource_id": 120,
+      "name_code": 3009,
+      "name_tw": "N102",
+      "name_cn": "N102",
+      "corporation": "MISSILIS",
+      "rare": "SR",
+      "file_stem": "c120_00"
+    },
+    {
+      "id": 112101,
+      "resource_id": 121,
+      "name_code": 5085,
+      "name_tw": "安妮：奇蹟仙女",
+      "name_cn": "安妮：奇迹仙女",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c121_00"
+    },
+    {
+      "id": 313001,
+      "resource_id": 130,
+      "name_code": 5026,
+      "name_tw": "梅里",
+      "name_cn": "梅里",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c130_00"
+    },
+    {
+      "id": 113101,
+      "resource_id": 131,
+      "name_code": 5027,
+      "name_tw": "佩珀",
+      "name_cn": "佩珀",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c131_00"
+    },
+    {
+      "id": 313201,
+      "resource_id": 132,
+      "name_code": 5064,
+      "name_tw": "梅里：海灣女神",
+      "name_cn": "梅里：海湾女神",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c132_00"
+    },
+    {
+      "id": 314001,
+      "resource_id": 140,
+      "name_code": 5002,
+      "name_tw": "舒格",
+      "name_cn": "舒格",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c140_00"
+    },
+    {
+      "id": 314101,
+      "resource_id": 141,
+      "name_code": 5028,
+      "name_tw": "米爾克",
+      "name_cn": "米尔克",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c141_00"
+    },
+    {
+      "id": 314201,
+      "resource_id": 142,
+      "name_code": 5010,
+      "name_tw": "普琳瑪",
+      "name_cn": "普琳玛",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c142_00"
+    },
+    {
+      "id": 314301,
+      "resource_id": 143,
+      "name_code": 5150,
+      "name_tw": "米爾克：花漾兔女郎",
+      "name_cn": "米尔克：花漾兔女郎",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c143_00"
+    },
+    {
+      "id": 115001,
+      "resource_id": 150,
+      "name_code": 5014,
+      "name_tw": "尤莉亞",
+      "name_cn": "尤莉亚",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c150_00"
+    },
+    {
+      "id": 116001,
+      "resource_id": 160,
+      "name_code": 5006,
+      "name_tw": "尤妮",
+      "name_cn": "尤妮",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c160_00"
+    },
+    {
+      "id": 116101,
+      "resource_id": 161,
+      "name_code": 3006,
+      "name_tw": "米哈拉",
+      "name_cn": "米哈拉",
+      "corporation": "MISSILIS",
+      "rare": "SR",
+      "file_stem": "c161_00"
+    },
+    {
+      "id": 116201,
+      "resource_id": 162,
+      "name_code": 5138,
+      "name_tw": "米哈拉：羈絆鎖鏈",
+      "name_cn": "米哈拉：羁绊锁链",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c162_00"
+    },
+    {
+      "id": 217001,
+      "resource_id": 170,
+      "name_code": 5007,
+      "name_tw": "普麗瓦蒂",
+      "name_cn": "普丽瓦蒂",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c170_00"
+    },
+    {
+      "id": 317101,
+      "resource_id": 171,
+      "name_code": 5029,
+      "name_tw": "尤爾夏",
+      "name_cn": "尤尔夏",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c171_00"
+    },
+    {
+      "id": 117201,
+      "resource_id": 172,
+      "name_code": 5030,
+      "name_tw": "艾德米",
+      "name_cn": "艾德米",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c172_00"
+    },
+    {
+      "id": 218001,
+      "resource_id": 180,
+      "name_code": 5031,
+      "name_tw": "吉蘿婷",
+      "name_cn": "吉萝婷",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c180_00"
+    },
+    {
+      "id": 218101,
+      "resource_id": 181,
+      "name_code": 5032,
+      "name_tw": "梅登",
+      "name_cn": "梅登",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c181_00"
+    },
+    {
+      "id": 218201,
+      "resource_id": 182,
+      "name_code": 5128,
+      "name_tw": "吉蘿婷：寒冬殺手",
+      "name_cn": "吉萝婷：寒冬杀手",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c182_00"
+    },
+    {
+      "id": 218301,
+      "resource_id": 183,
+      "name_code": 5127,
+      "name_tw": "梅登：冰玫瑰",
+      "name_cn": "梅登：冰玫瑰",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c183_00"
+    },
+    {
+      "id": 319001,
+      "resource_id": 190,
+      "name_code": 5033,
+      "name_tw": "魯德米拉",
+      "name_cn": "鲁德米拉",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c190_00"
+    },
+    {
+      "id": 319101,
+      "resource_id": 191,
+      "name_code": 5004,
+      "name_tw": "愛麗絲",
+      "name_cn": "爱丽丝",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c191_00"
+    },
+    {
+      "id": 119201,
+      "resource_id": 192,
+      "name_code": 5081,
+      "name_tw": "托比",
+      "name_cn": "托比",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c192_00"
+    },
+    {
+      "id": 319301,
+      "resource_id": 193,
+      "name_code": 3011,
+      "name_tw": "尼夫",
+      "name_cn": "尼夫",
+      "corporation": "TETRA",
+      "rare": "SR",
+      "file_stem": "c193_00"
+    },
+    {
+      "id": 319401,
+      "resource_id": 194,
+      "name_code": 5103,
+      "name_tw": "魯德米拉：冬日之主",
+      "name_cn": "鲁德米拉：冬日之主",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c194_00"
+    },
+    {
+      "id": 319501,
+      "resource_id": 195,
+      "name_code": 5114,
+      "name_tw": "愛麗絲：仙境兔女郎",
+      "name_cn": "爱丽丝：仙境兔女郎",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c195_00"
+    },
+    {
+      "id": 320001,
+      "resource_id": 200,
+      "name_code": 5034,
+      "name_tw": "露菲",
+      "name_cn": "露菲",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c200_00"
+    },
+    {
+      "id": 320101,
+      "resource_id": 201,
+      "name_code": 5035,
+      "name_tw": "楊",
+      "name_cn": "杨",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c201_00"
+    },
+    {
+      "id": 320201,
+      "resource_id": 202,
+      "name_code": 5036,
+      "name_tw": "朵拉",
+      "name_cn": "朵拉",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c202_00"
+    },
+    {
+      "id": 320301,
+      "resource_id": 203,
+      "name_code": 5087,
+      "name_tw": "露菲：冬日購物狂",
+      "name_cn": "露菲：冬日购物狂",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c203_00"
+    },
+    {
+      "id": 321001,
+      "resource_id": 210,
+      "name_code": 5003,
+      "name_tw": "艾可希雅",
+      "name_cn": "艾可希雅",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c210_00"
+    },
+    {
+      "id": 321201,
+      "resource_id": 212,
+      "name_code": 5037,
+      "name_tw": "諾薇兒",
+      "name_cn": "诺薇儿",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c212_00"
+    },
+    {
+      "id": 422001,
+      "resource_id": 220,
+      "name_code": 5012,
+      "name_tw": "白雪公主",
+      "name_cn": "白雪公主",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c220_00"
+    },
+    {
+      "id": 422101,
+      "resource_id": 221,
+      "name_code": 5040,
+      "name_tw": "長髮公主",
+      "name_cn": "长发公主",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c221_00"
+    },
+    {
+      "id": 422201,
+      "resource_id": 222,
+      "name_code": 5041,
+      "name_tw": "紅蓮",
+      "name_cn": "红莲",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c222_00"
+    },
+    {
+      "id": 422301,
+      "resource_id": 223,
+      "name_code": 5155,
+      "name_tw": "娜由塔",
+      "name_cn": "娜由塔",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c223_00"
+    },
+    {
+      "id": 422401,
+      "resource_id": 224,
+      "name_code": 5102,
+      "name_tw": "白雪公主：純真年代",
+      "name_cn": "白雪公主：纯真年代",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c224_00"
+    },
+    {
+      "id": 422501,
+      "resource_id": 225,
+      "name_code": 5105,
+      "name_tw": "紅蓮：暗影",
+      "name_cn": "红莲：暗影",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c225_00"
+    },
+    {
+      "id": 422601,
+      "resource_id": 226,
+      "name_code": 5123,
+      "name_tw": "長髮公主：純潔恩典",
+      "name_cn": "长发公主：纯洁恩典",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c226_00"
+    },
+    {
+      "id": 423001,
+      "resource_id": 230,
+      "name_code": 5042,
+      "name_tw": "哈蘭",
+      "name_cn": "哈兰",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c230_00"
+    },
+    {
+      "id": 423101,
+      "resource_id": 231,
+      "name_code": 5013,
+      "name_tw": "伊莎貝爾",
+      "name_cn": "伊莎贝尔",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c231_00"
+    },
+    {
+      "id": 423201,
+      "resource_id": 232,
+      "name_code": 5043,
+      "name_tw": "諾雅",
+      "name_cn": "诺雅",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c232_00"
+    },
+    {
+      "id": 423301,
+      "resource_id": 233,
+      "name_code": 5061,
+      "name_tw": "桃樂絲",
+      "name_cn": "桃乐丝",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c233_00"
+    },
+    {
+      "id": 423401,
+      "resource_id": 234,
+      "name_code": 5145,
+      "name_tw": "桃樂絲：機緣巧遇",
+      "name_cn": "桃乐丝：机缘巧遇",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c234_00"
+    },
+    {
+      "id": 324001,
+      "resource_id": 240,
+      "name_code": 3004,
+      "name_tw": "魯瑪妮",
+      "name_cn": "鲁玛妮",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c240_00"
+    },
+    {
+      "id": 324101,
+      "resource_id": 241,
+      "name_code": 5038,
+      "name_tw": "艾菲涅爾",
+      "name_cn": "艾菲涅尔",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c241_00"
+    },
+    {
+      "id": 324201,
+      "resource_id": 242,
+      "name_code": 5039,
+      "name_tw": "富克旺",
+      "name_cn": "富克旺",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c242_00"
+    },
+    {
+      "id": 426001,
+      "resource_id": 260,
+      "name_code": 5044,
+      "name_tw": "神罰",
+      "name_cn": "神罚",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c260_00"
+    },
+    {
+      "id": 426101,
+      "resource_id": 261,
+      "name_code": 5056,
+      "name_tw": "尼希利斯塔",
+      "name_cn": "尼希利斯塔",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c261_00"
+    },
+    {
+      "id": 426201,
+      "resource_id": 262,
+      "name_code": 5156,
+      "name_tw": "莉貝雷利奧",
+      "name_cn": "莉贝雷利奥",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c262_00"
+    },
+    {
+      "id": 327001,
+      "resource_id": 270,
+      "name_code": 5008,
+      "name_tw": "布蘭兒",
+      "name_cn": "布兰儿",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c270_00"
+    },
+    {
+      "id": 327101,
+      "resource_id": 271,
+      "name_code": 5009,
+      "name_tw": "諾亞爾",
+      "name_cn": "诺亚尔",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c271_00"
+    },
+    {
+      "id": 327201,
+      "resource_id": 272,
+      "name_code": 5049,
+      "name_tw": "露姬",
+      "name_cn": "露姬",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c272_00"
+    },
+    {
+      "id": 228001,
+      "resource_id": 280,
+      "name_code": 5045,
+      "name_tw": "羅珊娜",
+      "name_cn": "罗珊娜",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c280_00"
+    },
+    {
+      "id": 328101,
+      "resource_id": 281,
+      "name_code": 1021,
+      "name_tw": "牡丹",
+      "name_cn": "牡丹",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c281_00"
+    },
+    {
+      "id": 328201,
+      "resource_id": 282,
+      "name_code": 1012,
+      "name_tw": "櫻花",
+      "name_cn": "樱花",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c282_00"
+    },
+    {
+      "id": 328301,
+      "resource_id": 283,
+      "name_code": 5116,
+      "name_tw": "羅珊娜：高雅海洋",
+      "name_cn": "罗珊娜：高雅海洋",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c283_00"
+    },
+    {
+      "id": 328401,
+      "resource_id": 284,
+      "name_code": 5117,
+      "name_tw": "櫻花：夏日綻放",
+      "name_cn": "樱花：夏日绽放",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c284_00"
+    },
+    {
+      "id": 129001,
+      "resource_id": 290,
+      "name_code": 1019,
+      "name_tw": "瑪娜",
+      "name_cn": "玛娜",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c290_00"
+    },
+    {
+      "id": 129101,
+      "resource_id": 291,
+      "name_code": 3010,
+      "name_tw": "艾瑟兒",
+      "name_cn": "艾瑟儿",
+      "corporation": "MISSILIS",
+      "rare": "SR",
+      "file_stem": "c291_00"
+    },
+    {
+      "id": 230001,
+      "resource_id": 300,
+      "name_code": 1013,
+      "name_tw": "士兵E.G.",
+      "name_cn": "士兵E.G.",
+      "corporation": "ELYSION",
+      "rare": "R",
+      "file_stem": "c300_00"
+    },
+    {
+      "id": 230101,
+      "resource_id": 301,
+      "name_code": 1014,
+      "name_tw": "士兵F.A.",
+      "name_cn": "士兵F.A.",
+      "corporation": "ELYSION",
+      "rare": "R",
+      "file_stem": "c301_00"
+    },
+    {
+      "id": 130201,
+      "resource_id": 302,
+      "name_code": 1015,
+      "name_tw": "產品08",
+      "name_cn": "产品08",
+      "corporation": "MISSILIS",
+      "rare": "R",
+      "file_stem": "c302_00"
+    },
+    {
+      "id": 130301,
+      "resource_id": 303,
+      "name_code": 1016,
+      "name_tw": "產品12",
+      "name_cn": "产品12",
+      "corporation": "MISSILIS",
+      "rare": "R",
+      "file_stem": "c303_00"
+    },
+    {
+      "id": 330401,
+      "resource_id": 304,
+      "name_code": 1017,
+      "name_tw": "iDoll花",
+      "name_cn": "iDoll花",
+      "corporation": "TETRA",
+      "rare": "R",
+      "file_stem": "c304_00"
+    },
+    {
+      "id": 330501,
+      "resource_id": 305,
+      "name_code": 1018,
+      "name_tw": "iDoll海",
+      "name_cn": "iDoll海",
+      "corporation": "TETRA",
+      "rare": "R",
+      "file_stem": "c305_00"
+    },
+    {
+      "id": 230601,
+      "resource_id": 306,
+      "name_code": 1025,
+      "name_tw": "士兵O.W.",
+      "name_cn": "士兵O.W.",
+      "corporation": "ELYSION",
+      "rare": "R",
+      "file_stem": "c306_00"
+    },
+    {
+      "id": 130701,
+      "resource_id": 307,
+      "name_code": 1024,
+      "name_tw": "產品23",
+      "name_cn": "产品23",
+      "corporation": "MISSILIS",
+      "rare": "R",
+      "file_stem": "c307_00"
+    },
+    {
+      "id": 330801,
+      "resource_id": 308,
+      "name_code": 1023,
+      "name_tw": "iDoll太陽",
+      "name_cn": "iDoll太阳",
+      "corporation": "TETRA",
+      "rare": "R",
+      "file_stem": "c308_00"
+    },
+    {
+      "id": 331001,
+      "resource_id": 310,
+      "name_code": 5046,
+      "name_tw": "愛德",
+      "name_cn": "爱德",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c310_00"
+    },
+    {
+      "id": 331101,
+      "resource_id": 311,
+      "name_code": 5050,
+      "name_tw": "可可",
+      "name_cn": "可可",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c311_00"
+    },
+    {
+      "id": 331201,
+      "resource_id": 312,
+      "name_code": 5051,
+      "name_tw": "索達",
+      "name_cn": "索达",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c312_00"
+    },
+    {
+      "id": 231301,
+      "resource_id": 313,
+      "name_code": 5106,
+      "name_tw": "普麗瓦蒂：不友善的女僕",
+      "name_cn": "普丽瓦蒂：不友善的女仆",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c313_00"
+    },
+    {
+      "id": 331401,
+      "resource_id": 314,
+      "name_code": 5113,
+      "name_tw": "索達：閃亮兔女郎",
+      "name_cn": "索达：闪亮兔女郎",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c314_00"
+    },
+    {
+      "id": 331501,
+      "resource_id": 315,
+      "name_code": 5151,
+      "name_tw": "愛德：特務兔女郎",
+      "name_cn": "爱德：特务兔女郎",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c315_00"
+    },
+    {
+      "id": 331601,
+      "resource_id": 316,
+      "name_code": 5163,
+      "name_tw": "薇爾維特",
+      "name_cn": "薇尔维特",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c316_00"
+    },
+    {
+      "id": 232101,
+      "resource_id": 321,
+      "name_code": 5048,
+      "name_tw": "瑪律恰那",
+      "name_cn": "玛律恰那",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c321_00"
+    },
+    {
+      "id": 232201,
+      "resource_id": 322,
+      "name_code": 5176,
+      "name_tw": "瑪律恰那：海洋進修",
+      "name_cn": "玛律恰那：海洋进修",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c322_00"
+    },
+    {
+      "id": 433001,
+      "resource_id": 330,
+      "name_code": 5065,
+      "name_tw": "皇冠",
+      "name_cn": "皇冠",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c330_00"
+    },
+    {
+      "id": 433101,
+      "resource_id": 331,
+      "name_code": 5157,
+      "name_tw": "鐘鳴",
+      "name_cn": "钟鸣",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c331_00"
+    },
+    {
+      "id": 235001,
+      "resource_id": 350,
+      "name_code": 5079,
+      "name_tw": "馬斯特",
+      "name_cn": "马斯特",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c350_00"
+    },
+    {
+      "id": 235101,
+      "resource_id": 351,
+      "name_code": 5063,
+      "name_tw": "安克",
+      "name_cn": "安克",
+      "corporation": "ELYSION",
+      "rare": "SR",
+      "file_stem": "c351_00"
+    },
+    {
+      "id": 235201,
+      "resource_id": 352,
+      "name_code": 5066,
+      "name_tw": "海倫",
+      "name_cn": "海伦",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c352_00"
+    },
+    {
+      "id": 235301,
+      "resource_id": 353,
+      "name_code": 5098,
+      "name_tw": "海倫：海藍寶石",
+      "name_cn": "海伦：海蓝宝石",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c353_00"
+    },
+    {
+      "id": 235401,
+      "resource_id": 354,
+      "name_code": 5130,
+      "name_tw": "馬斯特：浪漫的女僕",
+      "name_cn": "马斯特：浪漫的女仆",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c354_00"
+    },
+    {
+      "id": 235501,
+      "resource_id": 355,
+      "name_code": 5131,
+      "name_tw": "安克：天真的女僕",
+      "name_cn": "安克：天真的女仆",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c355_00"
+    },
+    {
+      "id": 136101,
+      "resource_id": 361,
+      "name_code": 5053,
+      "name_tw": "吉洛",
+      "name_cn": "吉洛",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c361_00"
+    },
+    {
+      "id": 338001,
+      "resource_id": 380,
+      "name_code": 5068,
+      "name_tw": "尼羅",
+      "name_cn": "尼罗",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c380_00"
+    },
+    {
+      "id": 338101,
+      "resource_id": 381,
+      "name_code": 5054,
+      "name_tw": "餅乾",
+      "name_cn": "饼干",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c381_00"
+    },
+    {
+      "id": 338201,
+      "resource_id": 382,
+      "name_code": 5092,
+      "name_tw": "萊昂納",
+      "name_cn": "莱昂纳",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c382_00"
+    },
+    {
+      "id": 239001,
+      "resource_id": 390,
+      "name_code": 5088,
+      "name_tw": "茨瓦伊",
+      "name_cn": "茨瓦伊",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c390_00"
+    },
+    {
+      "id": 139101,
+      "resource_id": 391,
+      "name_code": 5077,
+      "name_tw": "愛因",
+      "name_cn": "爱因",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c391_00"
+    },
+    {
+      "id": 339201,
+      "resource_id": 392,
+      "name_code": 5069,
+      "name_tw": "萊伊",
+      "name_cn": "莱伊",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c392_00"
+    },
+    {
+      "id": 140001,
+      "resource_id": 400,
+      "name_code": 5055,
+      "name_tw": "吉爾提",
+      "name_cn": "吉尔提",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c400_00"
+    },
+    {
+      "id": 140101,
+      "resource_id": 401,
+      "name_code": 5059,
+      "name_tw": "森",
+      "name_cn": "森",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c401_00"
+    },
+    {
+      "id": 140201,
+      "resource_id": 402,
+      "name_code": 5078,
+      "name_tw": "坎西",
+      "name_cn": "坎西",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c402_00"
+    },
+    {
+      "id": 140301,
+      "resource_id": 403,
+      "name_code": 5121,
+      "name_tw": "坎西：逃生女王",
+      "name_cn": "坎西：逃生女王",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c403_00"
+    },
+    {
+      "id": 140401,
+      "resource_id": 404,
+      "name_code": 5182,
+      "name_tw": "吉爾提：神力兔女郎",
+      "name_cn": "吉尔提：神力兔女郎",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c404_00"
+    },
+    {
+      "id": 140501,
+      "resource_id": 405,
+      "name_code": 5183,
+      "name_tw": "森：疾速兔女郎",
+      "name_cn": "森：疾速兔女郎",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c405_00"
+    },
+    {
+      "id": 141101,
+      "resource_id": 411,
+      "name_code": 5126,
+      "name_tw": "芙羅拉",
+      "name_cn": "芙罗拉",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c411_00"
+    },
+    {
+      "id": 141201,
+      "resource_id": 412,
+      "name_code": 5134,
+      "name_tw": "特蕾娜",
+      "name_cn": "特蕾娜",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c412_00"
+    },
+    {
+      "id": 343001,
+      "resource_id": 430,
+      "name_code": 5074,
+      "name_tw": "諾伊斯",
+      "name_cn": "诺伊斯",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c430_00"
+    },
+    {
+      "id": 343101,
+      "resource_id": 431,
+      "name_code": 5075,
+      "name_tw": "沃綸姆",
+      "name_cn": "沃纶姆",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c431_00"
+    },
+    {
+      "id": 343201,
+      "resource_id": 432,
+      "name_code": 5070,
+      "name_tw": "阿莉亞",
+      "name_cn": "阿莉亚",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c432_00"
+    },
+    {
+      "id": 244101,
+      "resource_id": 441,
+      "name_code": 5171,
+      "name_tw": "阿維斯塔",
+      "name_cn": "阿维斯塔",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c441_00"
+    },
+    {
+      "id": 145001,
+      "resource_id": 450,
+      "name_code": 5099,
+      "name_tw": "娜嘉",
+      "name_cn": "娜嘉",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c450_00"
+    },
+    {
+      "id": 145101,
+      "resource_id": 451,
+      "name_code": 5100,
+      "name_tw": "蒂亞",
+      "name_cn": "蒂亚",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c451_00"
+    },
+    {
+      "id": 447001,
+      "resource_id": 470,
+      "name_code": 5101,
+      "name_tw": "小紅帽",
+      "name_cn": "小红帽",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c470_00"
+    },
+    {
+      "id": 447101,
+      "resource_id": 471,
+      "name_code": 5161,
+      "name_tw": "白雪公主：重型武裝",
+      "name_cn": "白雪公主：重型武装",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c471_00"
+    },
+    {
+      "id": 447201,
+      "resource_id": 472,
+      "name_code": 5186,
+      "name_tw": "紅蓮：弒神",
+      "name_cn": "红莲：弑神",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c472_00"
+    },
+    {
+      "id": 447301,
+      "resource_id": 473,
+      "name_code": 5187,
+      "name_tw": "長髮公主：聖域",
+      "name_cn": "长发公主：圣域",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c473_00"
+    },
+    {
+      "id": 150001,
+      "resource_id": 500,
+      "name_code": 5107,
+      "name_tw": "伊萊格",
+      "name_cn": "伊莱格",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c500_00"
+    },
+    {
+      "id": 150101,
+      "resource_id": 501,
+      "name_code": 5112,
+      "name_tw": "特羅尼",
+      "name_cn": "特罗尼",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c501_00"
+    },
+    {
+      "id": 150201,
+      "resource_id": 502,
+      "name_code": 5146,
+      "name_tw": "伊萊格：BOOM與驚嚇",
+      "name_cn": "伊莱格：BOOM与惊吓",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c502_00"
+    },
+    {
+      "id": 451101,
+      "resource_id": 511,
+      "name_code": 5124,
+      "name_tw": "灰姑娘",
+      "name_cn": "灰姑娘",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c511_00"
+    },
+    {
+      "id": 451301,
+      "resource_id": 513,
+      "name_code": 5137,
+      "name_tw": "小美人魚",
+      "name_cn": "小美人鱼",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c513_00"
+    },
+    {
+      "id": 451401,
+      "resource_id": 514,
+      "name_code": 5125,
+      "name_tw": "格拉維",
+      "name_cn": "格拉维",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c514_00"
+    },
+    {
+      "id": 451501,
+      "resource_id": 515,
+      "name_code": 5175,
+      "name_tw": "灰姑娘：琉璃波光",
+      "name_cn": "灰姑娘：琉璃波光",
+      "corporation": "PILGRIM",
+      "rare": "SSR",
+      "file_stem": "c515_00"
+    },
+    {
+      "id": 352001,
+      "resource_id": 520,
+      "name_code": 5135,
+      "name_tw": "布蕾德",
+      "name_cn": "布蕾德",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c520_00"
+    },
+    {
+      "id": 352101,
+      "resource_id": 521,
+      "name_code": 5136,
+      "name_tw": "克勞斯特",
+      "name_cn": "克劳斯特",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c521_00"
+    },
+    {
+      "id": 253201,
+      "resource_id": 532,
+      "name_code": 5144,
+      "name_tw": "索拉",
+      "name_cn": "索拉",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c532_00"
+    },
+    {
+      "id": 355001,
+      "resource_id": 550,
+      "name_code": 5111,
+      "name_tw": "貝伊",
+      "name_cn": "贝伊",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c550_00"
+    },
+    {
+      "id": 355101,
+      "resource_id": 551,
+      "name_code": 5115,
+      "name_tw": "克雷伊",
+      "name_cn": "克雷伊",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c551_00"
+    },
+    {
+      "id": 357001,
+      "resource_id": 570,
+      "name_code": 5174,
+      "name_tw": "方舟黑色遊俠",
+      "name_cn": "方舟黑色游侠",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c570_00"
+    },
+    {
+      "id": 258001,
+      "resource_id": 580,
+      "name_code": 5122,
+      "name_tw": "潘托姆",
+      "name_cn": "潘托姆",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c580_00"
+    },
+    {
+      "id": 258101,
+      "resource_id": 581,
+      "name_code": 5140,
+      "name_tw": "阿爾卡娜",
+      "name_cn": "阿尔卡娜",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c581_00"
+    },
+    {
+      "id": 258201,
+      "resource_id": 582,
+      "name_code": 5162,
+      "name_tw": "蕾貝兒",
+      "name_cn": "蕾贝儿",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c582_00"
+    },
+    {
+      "id": 258301,
+      "resource_id": 583,
+      "name_code": 5167,
+      "name_tw": "阿爾卡娜：命運伴侶",
+      "name_cn": "阿尔卡娜：命运伴侣",
+      "corporation": "ELYSION",
+      "rare": "SSR",
+      "file_stem": "c583_00"
+    },
+    {
+      "id": 159001,
+      "resource_id": 590,
+      "name_code": 5139,
+      "name_tw": "莫莉",
+      "name_cn": "莫莉",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c590_00"
+    },
+    {
+      "id": 360001,
+      "resource_id": 600,
+      "name_code": 5172,
+      "name_tw": "敏特",
+      "name_cn": "敏特",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c600_00"
+    },
+    {
+      "id": 360101,
+      "resource_id": 601,
+      "name_code": 5173,
+      "name_tw": "普莉卡",
+      "name_cn": "普莉卡",
+      "corporation": "TETRA",
+      "rare": "SSR",
+      "file_stem": "c601_00"
+    },
+    {
+      "id": 162001,
+      "resource_id": 620,
+      "name_code": 5168,
+      "name_tw": "白鶴",
+      "name_cn": "白鹤",
+      "corporation": "MISSILIS",
+      "rare": "SSR",
+      "file_stem": "c620_00"
+    },
+    {
+      "id": 580001,
+      "resource_id": 800,
+      "name_code": 5089,
+      "name_tw": "真紀真",
+      "name_cn": "真纪真",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c800_00"
+    },
+    {
+      "id": 580101,
+      "resource_id": 801,
+      "name_code": 5090,
+      "name_tw": "帕瓦",
+      "name_cn": "帕瓦",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c801_00"
+    },
+    {
+      "id": 580201,
+      "resource_id": 802,
+      "name_code": 3012,
+      "name_tw": "姬野",
+      "name_cn": "姬野",
+      "corporation": "ABNORMAL",
+      "rare": "SR",
+      "file_stem": "c802_00"
+    },
+    {
+      "id": 581001,
+      "resource_id": 810,
+      "name_code": 5094,
+      "name_tw": "2B",
+      "name_cn": "2B",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c810_00"
+    },
+    {
+      "id": 581101,
+      "resource_id": 811,
+      "name_code": 5095,
+      "name_tw": "A2",
+      "name_cn": "A2",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c811_00"
+    },
+    {
+      "id": 581201,
+      "resource_id": 812,
+      "name_code": 5096,
+      "name_tw": "帕斯卡",
+      "name_cn": "帕斯卡",
+      "corporation": "ABNORMAL",
+      "rare": "SR",
+      "file_stem": "c812_00"
+    },
+    {
+      "id": 582001,
+      "resource_id": 820,
+      "name_code": 5108,
+      "name_tw": "雷姆",
+      "name_cn": "雷姆",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c820_00"
+    },
+    {
+      "id": 582101,
+      "resource_id": 821,
+      "name_code": 5109,
+      "name_tw": "愛蜜莉雅",
+      "name_cn": "爱蜜莉雅",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c821_00"
+    },
+    {
+      "id": 582201,
+      "resource_id": 822,
+      "name_code": 3013,
+      "name_tw": "拉姆",
+      "name_cn": "拉姆",
+      "corporation": "ABNORMAL",
+      "rare": "SR",
+      "file_stem": "c822_00"
+    },
+    {
+      "id": 583001,
+      "resource_id": 830,
+      "name_code": 5118,
+      "name_tw": "明日香",
+      "name_cn": "明日香",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c830_00"
+    },
+    {
+      "id": 583101,
+      "resource_id": 831,
+      "name_code": 5119,
+      "name_tw": "零",
+      "name_cn": "零",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c831_00"
+    },
+    {
+      "id": 583201,
+      "resource_id": 832,
+      "name_code": 5120,
+      "name_tw": "真理",
+      "name_cn": "真理",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c832_00"
+    },
+    {
+      "id": 583301,
+      "resource_id": 833,
+      "name_code": 3014,
+      "name_tw": "美里",
+      "name_cn": "美里",
+      "corporation": "ABNORMAL",
+      "rare": "SR",
+      "file_stem": "c833_00"
+    },
+    {
+      "id": 583401,
+      "resource_id": 834,
+      "name_code": 5132,
+      "name_tw": "零（暫稱）",
+      "name_cn": "零（暂称）",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c834_00"
+    },
+    {
+      "id": 583501,
+      "resource_id": 835,
+      "name_code": 5133,
+      "name_tw": "明日香：WILLE",
+      "name_cn": "明日香：WILLE",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c835_00"
+    },
+    {
+      "id": 583601,
+      "resource_id": 836,
+      "name_code": 3015,
+      "name_tw": "櫻",
+      "name_cn": "樱",
+      "corporation": "ABNORMAL",
+      "rare": "SR",
+      "file_stem": "c836_00"
+    },
+    {
+      "id": 584001,
+      "resource_id": 840,
+      "name_code": 5152,
+      "name_tw": "艾達",
+      "name_cn": "艾达",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c840_00"
+    },
+    {
+      "id": 584101,
+      "resource_id": 841,
+      "name_code": 5153,
+      "name_tw": "吉兒",
+      "name_cn": "吉儿",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c841_00"
+    },
+    {
+      "id": 584201,
+      "resource_id": 842,
+      "name_code": 3017,
+      "name_tw": "克蕾兒",
+      "name_cn": "克蕾儿",
+      "corporation": "ABNORMAL",
+      "rare": "SR",
+      "file_stem": "c842_00"
+    },
+    {
+      "id": 585001,
+      "resource_id": 850,
+      "name_code": 5142,
+      "name_tw": "伊芙",
+      "name_cn": "伊芙",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c850_00"
+    },
+    {
+      "id": 585101,
+      "resource_id": 851,
+      "name_code": 5143,
+      "name_tw": "蕾雯",
+      "name_cn": "蕾雯",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c851_00"
+    },
+    {
+      "id": 585201,
+      "resource_id": 852,
+      "name_code": 3016,
+      "name_tw": "百合",
+      "name_cn": "百合",
+      "corporation": "ABNORMAL",
+      "rare": "SR",
+      "file_stem": "c852_00"
+    },
+    {
+      "id": 586001,
+      "resource_id": 860,
+      "name_code": 5164,
+      "name_tw": "千束",
+      "name_cn": "千束",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c860_00"
+    },
+    {
+      "id": 586101,
+      "resource_id": 861,
+      "name_code": 5165,
+      "name_tw": "瀧奈",
+      "name_cn": "泷奈",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c861_00"
+    },
+    {
+      "id": 586201,
+      "resource_id": 862,
+      "name_code": 3018,
+      "name_tw": "胡桃",
+      "name_cn": "胡桃",
+      "corporation": "ABNORMAL",
+      "rare": "SR",
+      "file_stem": "c862_00"
+    },
+    {
+      "id": 587001,
+      "resource_id": 870,
+      "name_code": 5179,
+      "name_tw": "QUEEN（真）",
+      "name_cn": "QUEEN（真）",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c870_00"
+    },
+    {
+      "id": 587101,
+      "resource_id": 871,
+      "name_code": 5180,
+      "name_tw": "雪子",
+      "name_cn": "雪子",
+      "corporation": "ABNORMAL",
+      "rare": "SSR",
+      "file_stem": "c871_00"
+    },
+    {
+      "id": 587201,
+      "resource_id": 872,
+      "name_code": 3019,
+      "name_tw": "埃癸斯",
+      "name_cn": "埃癸斯",
+      "corporation": "ABNORMAL",
+      "rare": "SR",
+      "file_stem": "c872_00"
+    }
+  ]
+}
